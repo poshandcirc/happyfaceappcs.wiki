@@ -59,25 +59,21 @@ User, DiaryEntry
 Should be independently usable (no features connecting users yet). Graph functions should work properly. Possible search function on daily diary to easily access a specific date. 
 
 #### Week 1
-_planing your app_
-Finish mapping out the basic layout of the overall app and doing rough sketches of the individual screens.
+Finish mapping out the basic layout of the overall app and doing rough sketches of the individual screens. Finish uploading entry option.
 
 #### Week 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+Finish profile and routine pages. Have a usable build by end of week.
 
 #### Week 3
-* [goals for the week]
+Figure out how to ramp up the sliding scale features (how to make them look appealing, designing sliders)
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+Brush up on anything necessary, focus on design elements.
 
 #### Week 5
-_starting the polish_
-* [goals for the week]
+User testing to the max!
 
 #### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+Submit to app store!
 
 [Back to top ^](#)
