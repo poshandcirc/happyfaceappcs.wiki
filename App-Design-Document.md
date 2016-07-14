@@ -59,13 +59,13 @@ User, DiaryEntry
 Should be independently usable (no features connecting users yet). Graph functions should work properly. Possible search function on daily diary to easily access a specific date. 
 
 #### Week 1
-Finish mapping out the basic layout of the overall app and doing rough sketches of the individual screens. Finish uploading entry option.
+Finish mapping out the basic layout of the overall app and doing rough sketches of the individual screens. Finish first three view controllers and research (graphs, data models).
 
 #### Week 2
-Finish profile and routine pages. Have a usable build by end of week.
+Plotting graphs (optional: segmented controller)
 
 #### Week 3
-Figure out how to ramp up the sliding scale features (how to make them look appealing, designing sliders)
+Profile page (UI and Parse Maybe)
 
 #### Week 4
 Brush up on anything necessary, focus on design elements.
